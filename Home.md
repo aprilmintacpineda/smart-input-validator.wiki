@@ -1,5 +1,8 @@
 # smart-input-validator
 
+## Docs
+- [Validation rules](https://github.com/aprilmintacpineda/smart-input-validator/wiki/List-of-Validation-Rules)
+
 ## Guide
 
 #### Install
