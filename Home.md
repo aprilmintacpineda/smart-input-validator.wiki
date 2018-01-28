@@ -17,7 +17,7 @@ validator(inputs, rules[, customErrorMessages])
 ```
 
 - **inputs** is a key-value pair where the key is the field name and the value is the user input.
-- **rules** is a key-value pair where the key is the field and the value will be the rules for the validation of that field.
+- **rules** is a key-value pair where the key is the field and the value will be the rules for the validation of that field. Each rules are separated by `|`. Don't add spaces before and after `,`, `:` and `|`.
 - **customErrorMessages** is a multi-dimension key-value pair, the first dimension is the field and the second dimension is another key-value pair where the key is the rule and the value is the error message that will be returned.
 
 ###### Example codes
