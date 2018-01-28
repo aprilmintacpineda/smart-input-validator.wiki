@@ -20,6 +20,31 @@ validator(inputs, rules[, customErrorMessages])
 - **rules** is a key-value pair where the key is the field and the value will be the rules for the validation of that field. Each rules are separated by `|`. Don't add spaces before and after `,`, `:` and `|`.
 - **customErrorMessages** is a multi-dimension key-value pair, the first dimension is the field and the second dimension is another key-value pair where the key is the rule and the value is the error message that will be returned.
 
+The general format is as follows:
+
+```js
+let errors = validator(
+  // parameter 1 is user inputs
+  {
+    input1: 'value1',
+    input2: 'value2'
+  },
+  // parameter 2 is the rules for the inputs
+  {
+    input1: 'rule1|rule2|rule3|rule4:value1,value2,value3|rule5:value1'
+  },
+  // parameter 3 is the optional custom error messages for the validations
+  {
+    input1: {
+      rule1: 'error!',
+      rule2: 'error!',
+      rule3: 'error!',
+      rule4: 'error!'
+    }
+  }
+);
+```
+
 ###### Example codes
 
 ```js
