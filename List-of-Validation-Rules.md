@@ -32,3 +32,4 @@ let errors = validator(
 - `input1: 'between:8,18'` -- a field with a minimum and maximum length.
 - `input1: 'email'` -- a field that should be a valid email.
 - `input1: 'allowedChars:alphabets,spaces,numbers'` -- a field that is restricted only to a particular set of character. Accepted values are **alphabets,spaces,numbers**.
+- `input1: 'in:choice 1, choice 2, choice 3, ...n'` -- a field that is restricted only to the available choices.
