@@ -1,5 +1,3 @@
-# List of Validation Rules
-
 ## General Format
 
 ```js
