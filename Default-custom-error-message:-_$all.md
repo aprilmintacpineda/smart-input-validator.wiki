@@ -12,7 +12,7 @@ smart-input-validator@^1.1.3
 
 You provide `_$all` in the `custom error messages` parameter.
 
-```
+```js
 import validator from 'smart-input-validator';
 
 const errors = validator({
@@ -35,7 +35,7 @@ console.log(errors);
 
 The codes above will output.
 
-```
+```js
 [ 'allowedChars error message for value1.',
   'value1 must be 8 to 18 characters long.',
   'value1 must be at least 8 characters long.',
@@ -46,7 +46,7 @@ The codes above will output.
 
 Built-in default error message was given as errors. But if you provide `_$all`:
 
-```
+```js
 import validator from 'smart-input-validator';
 
 const errors = validator({
@@ -71,7 +71,7 @@ console.log(errors);
 
 The codes above will now output:
 
-```
+```js
 [ 'allowedChars error message for value1.',
   'default custom error message for value1.',
   'default custom error message for value2.',
