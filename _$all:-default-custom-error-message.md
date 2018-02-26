@@ -1,3 +1,5 @@
+Available since v1.1.3
+
 ## What it does
 
 A `string` that basically acts as the default error that you can provide. If a field has an error and you did not provide a custom error message for that field, __but__ the `_$all` was provided on that field, then it will use it.
