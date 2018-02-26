@@ -1,4 +1,4 @@
-Available since v1.1.3
+smart-input-validator@^1.1.3
 
 ## What it does
 
