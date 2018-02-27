@@ -74,4 +74,4 @@ The codes above will ouput:
 
 ## Options
 
-- `options.stopAtFirstError` -- __not required__ -- tells the validator to stop at the very first error occurrence, so if an error was encountered on the very first occurrence, the validation will stop there and move to validated the next field.
+- `_$options.stopAtFirstError` -- __not required__ -- tells the validator to stop at the very first error occurrence, so if an error was encountered on the very first occurrence, the validation will stop there and move to validated the next field.
