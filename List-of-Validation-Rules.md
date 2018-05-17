@@ -43,7 +43,7 @@ let errors = validator(
 
 #### Equality related validations
 
-- `input1: 'equals:input_2'` -- a field that is equal to another field.
+- `input1: 'equals:another_field'` -- a field that is equal to another field. `another_field` could be a field in the `fields` parameter or an actual value.
 - `input1: 'regex:/([a-zA-Z])/'` -- a field that has specific characters allowed. Note that **regex** is affirmative. That means error occurs if `value.test(regex) == true`.
 - `input1: 'notRegex:/([a-zA-Z])/'` -- a field that has specific characters allowed. Note that **notRegex** is negative. That means error occurs if `value.test(regex) == false`.
 - `input1: 'bool'` -- a field that should be a boolean.
